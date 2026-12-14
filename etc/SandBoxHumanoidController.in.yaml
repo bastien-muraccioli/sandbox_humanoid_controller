@@ -28,7 +28,7 @@ ObserverPipelines:
   observers:
     - type: Encoder
       velocity: encoderVelocities
-      velocity: encoderFiniteDifferences
+      # velocity: encoderFiniteDifferences
     # - type: Attitude
     #   required: true
     #   update: true
